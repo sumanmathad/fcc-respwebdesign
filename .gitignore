@@ -1,0 +1,21 @@
+# Dependency folders (especially if you start using React/Vue/Node)
+node_modules/
+jspm_packages/
+
+# Operating System files
+.DS_Store
+Thumbs.db
+
+# Logs and databases
+*.log
+*.sqlite
+
+# Local environment variables (sensitive info)
+.env
+.env.local
+
+# Build folders
+dist/
+build/
+
+.vscode/
